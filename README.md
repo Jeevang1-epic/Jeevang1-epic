@@ -10,8 +10,6 @@
   <a href="https://g1-builder-universe-v2.vercel.app/">Portfolio</a>
   &nbsp;·&nbsp;
   <a href="https://jeevang1-epic.github.io/G1-chess-robot-build-log/">Chess Robot Build Log</a>
-  &nbsp;·&nbsp;
-  <a href="https://gitomon-world.vercel.app">Gitomon</a>
 </p>
 
 <picture>
@@ -22,13 +20,11 @@
 
 <br>
 
-<a href="https://gitomon-world.vercel.app" title="Explore Gitomon — Repository DNA Platform">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jeevang1-epic/Jeevang1-epic/output/contrib-skyline-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jeevang1-epic/Jeevang1-epic/output/contrib-skyline-light.svg">
-    <img width="100%" alt="Rolling 365-day 3D contribution building-block skyline with Public vs. Private/Internal breakdown and Gitomon companion" src="https://raw.githubusercontent.com/Jeevang1-epic/Jeevang1-epic/output/contrib-skyline-light.svg">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jeevang1-epic/Jeevang1-epic/output/contrib-skyline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jeevang1-epic/Jeevang1-epic/output/contrib-skyline-light.svg">
+  <img width="100%" alt="Rolling 365-day 3D contribution building-block skyline with Public vs. Private/Internal breakdown and Gitomon companion" src="https://raw.githubusercontent.com/Jeevang1-epic/Jeevang1-epic/output/contrib-skyline-light.svg">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jeevang1-epic/Jeevang1-epic/output/github-contribution-grid-snake-dark.svg">
@@ -53,7 +49,7 @@
 | --- | --- | --- |
 | **G11 Personal AI Operator** | Private *(v7.3)* | Local-first real-time voice and desktop AI runtime (`768 ms` warm spoken reply, `$0` local inference, SQLite parallel-wave DAG worktrees, A2A v1.0.1 + MCP, `52/52` `Pass^3` local evals). |
 | **PongPilot** | Private · [Live Sim](https://g1-builder-universe-v2.vercel.app/#pongpilot) | MuJoCo sim-to-real robotic table-tennis balancing and juggling on 6-DOF LeRobot SO-101 and dual-arm OpenArm (`100%` 30s hold across 200 trials, `4.5 mm` / `5.3 mm` PPO RMS error, OpenSCAD mount & real hardware loop). |
-| **Gitomon** | Private · [Live Platform](https://gitomon-world.vercel.app) | Full-stack developer platform turning GitHub repositories into deterministic 2.5D software creatures with Repository DNA, versioned genomes, evolution memory, and battles. |
+| **Gitomon** | Private *(coming soon)* | Full-stack developer platform turning GitHub repositories into deterministic 2.5D software creatures with Repository DNA, versioned genomes, evolution memory, and battles. |
 | **AgentForge QA Desktop** | Private *(in testing)* | Local Electron/React multi-agent coding workbench gating multiple coding agents behind independent deterministic verification before merging to `main`. |
 | **AYYO Humanoid** | Private *(sim-first)* | Simulation-first humanoid robotics foundation in ROS 2, Gazebo Harmonic, and MoveIt (contact-gated simulated grasping; hardware validation explicitly unclaimed). |
 | **G1 CoreChess** | Private *(hardware R&D)* | Camera-free self-moving smart chessboard under active hardware, firmware, and motion-planning development. |
@@ -117,8 +113,6 @@
 
 <p align="center">
   <a href="https://g1-builder-universe-v2.vercel.app/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://gitomon-world.vercel.app">Gitomon</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/puttala-jeevan-kumar">LinkedIn</a>
   &nbsp;·&nbsp;

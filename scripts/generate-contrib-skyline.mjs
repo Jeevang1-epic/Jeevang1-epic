@@ -572,7 +572,7 @@ function renderSkylineSvg(collection, mode) {
   <rect x="938" y="337" width="220" height="5" rx="2.5" fill="${t.innerBorder}"/>
   <rect x="938" y="337" width="${privBarW}" height="5" rx="2.5" fill="${t.privateAccent}"/>
 
-  <text x="1048" y="358" class="link-cta" text-anchor="middle">GITOMON-WORLD.VERCEL.APP ↗</text>
+  <text x="1048" y="358" class="link-cta" text-anchor="middle">GITOMON · COMING SOON</text>
 </svg>
 `;
 }
