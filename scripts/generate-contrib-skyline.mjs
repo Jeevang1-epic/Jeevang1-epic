@@ -501,29 +501,29 @@ function renderSkylineSvg(collection, mode) {
   <circle cx="32" cy="33" r="6.5" fill="${t.accentSoft}" opacity=".35" class="pulse"/>
   <circle cx="32" cy="33" r="3.2" fill="${t.accent}"/>
   <text x="48" y="37" class="hdr">CONTRIBUTION SKYLINE // ROLLING 365D</text>
-  <text x="386" y="37" class="micro">${spanLabel}</text>
+  <text x="384" y="37" class="micro">${spanLabel}</text>
 
-  <!-- Public vs Private / Internal telemetry pills (no streaks, no active days, no single-day max) -->
+  <!-- Rolling 12-month contribution totals (commits, PRs, merges, issues — no streaks or single-day peaks) -->
   <g>
-    <rect x="652" y="20" width="146" height="26" rx="5" fill="${t.panelBg}" stroke="${t.innerBorder}"/>
-    <text x="664" y="37" class="pill-k">12M TOTAL</text>
-    <text x="786" y="37" class="pill-v" text-anchor="end">${totalText}</text>
+    <rect x="572" y="20" width="220" height="26" rx="5" fill="${t.panelBg}" stroke="${t.innerBorder}"/>
+    <text x="584" y="37" class="pill-k">12M CONTRIBUTIONS</text>
+    <text x="780" y="37" class="pill-v" text-anchor="end">${totalText}</text>
 
-    <rect x="808" y="20" width="144" height="26" rx="5" fill="${t.panelBg}" stroke="${t.innerBorder}"/>
-    <circle cx="820" cy="33" r="3" fill="${t.accent}"/>
-    <text x="830" y="37" class="pill-k">PUBLIC</text>
-    <text x="940" y="37" class="pill-v" text-anchor="end">${pubText}</text>
+    <rect x="800" y="20" width="148" height="26" rx="5" fill="${t.panelBg}" stroke="${t.innerBorder}"/>
+    <circle cx="812" cy="33" r="3" fill="${t.accent}"/>
+    <text x="822" y="37" class="pill-k">PUBLIC</text>
+    <text x="936" y="37" class="pill-v" text-anchor="end">${pubText}</text>
 
-    <rect x="962" y="20" width="212" height="26" rx="5" fill="${t.panelBg}" stroke="${t.innerBorder}"/>
-    <circle cx="974" cy="33" r="3" fill="${t.privateAccent}"/>
-    <text x="984" y="37" class="pill-k">PRIVATE / INTERNAL</text>
+    <rect x="956" y="20" width="218" height="26" rx="5" fill="${t.panelBg}" stroke="${t.innerBorder}"/>
+    <circle cx="968" cy="33" r="3" fill="${t.privateAccent}"/>
+    <text x="978" y="37" class="pill-k">PRIVATE / INTERNAL</text>
     <text x="1162" y="37" class="pill-v" text-anchor="end">${privText}</text>
   </g>
 
   <!-- Left stage: 3D isometric building-block terrain -->
   <rect x="24" y="66" width="884" height="300" rx="8" fill="${t.panelBgSoft}" stroke="${t.innerBorder}"/>
   <rect x="24" y="66" width="884" height="300" rx="8" fill="url(#sky-grid-${mode})" opacity=".75"/>
-  <text x="40" y="86" class="micro">BUILDING-BLOCK TERRAIN // ROLLING 12-MONTH TIMELINE · CONTINUOUS DAILY SYNC</text>
+  <text x="40" y="86" class="micro">BUILDING-BLOCK TERRAIN // COMMITS · PRs · MERGES · ISSUES · CONTINUOUS DAILY SYNC</text>
 
   <!-- Isometric reference elevation lines + plinth + 3D blocks -->
   <g>
@@ -562,12 +562,12 @@ function renderSkylineSvg(collection, mode) {
   <text x="938" y="284" class="deck-sub">REPO DNA · BUILDER CLASS</text>
 
   <!-- Split ratio meters -->
-  <text x="938" y="305" class="bar-label">PUBLIC WORK</text>
+  <text x="938" y="305" class="bar-label">PUBLIC CONTRIBUTIONS</text>
   <text x="1158" y="305" class="bar-val" text-anchor="end">${pubPct}%</text>
   <rect x="938" y="311" width="220" height="5" rx="2.5" fill="${t.innerBorder}"/>
   <rect x="938" y="311" width="${pubBarW}" height="5" rx="2.5" fill="${t.accent}"/>
 
-  <text x="938" y="331" class="bar-label">PRIVATE / INTERNAL</text>
+  <text x="938" y="331" class="bar-label">PRIVATE CONTRIBUTIONS</text>
   <text x="1158" y="331" class="bar-val" text-anchor="end">${privPct}%</text>
   <rect x="938" y="337" width="220" height="5" rx="2.5" fill="${t.innerBorder}"/>
   <rect x="938" y="337" width="${privBarW}" height="5" rx="2.5" fill="${t.privateAccent}"/>
