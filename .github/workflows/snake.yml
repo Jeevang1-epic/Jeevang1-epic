@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Update Profile Visuals
 
 on:
   schedule:
@@ -8,22 +8,32 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    
+
     permissions:
       contents: write
-      
+
     steps:
-    
       - uses: actions/checkout@v4
-      
-      - uses: Platane/snk@v3
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate rolling 365-day contribution skyline
+        run: node scripts/generate-contrib-skyline.mjs --user "${{ github.repository_owner }}" --out-dir dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push to Output Branch
+      - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
