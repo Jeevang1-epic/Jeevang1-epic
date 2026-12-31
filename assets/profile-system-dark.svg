@@ -20,13 +20,14 @@
       text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
       .label { fill:#ADB1AF; font-size:13px; letter-spacing:1.7px; }
       .micro { fill:#747977; font-size:10px; letter-spacing:1.5px; }
-      .value { fill:#F3F1EC; font-size:16px; font-weight:600; letter-spacing:.45px; }
+      .value { fill:#F3F1EC; font-size:15px; font-weight:600; letter-spacing:.35px; }
       .value-sm { fill:#F3F1EC; font-size:13px; font-weight:600; letter-spacing:.35px; }
       .name { fill:#F3F1EC; font-size:42px; font-weight:700; letter-spacing:-1.3px; }
       .role { fill:#F3F1EC; font-size:18px; font-weight:700; letter-spacing:3.1px; }
       .copy { fill:#ADB1AF; font-size:17px; letter-spacing:.15px; }
-      .metric { fill:#F3F1EC; font-size:38px; font-weight:700; letter-spacing:-1.5px; }
-      .metric-label { fill:#ADB1AF; font-size:11px; font-weight:700; letter-spacing:1.55px; }
+      .metric { fill:#F3F1EC; font-size:34px; font-weight:700; letter-spacing:-1.4px; }
+      .metric-label { fill:#ADB1AF; font-size:10.5px; font-weight:700; letter-spacing:1.35px; }
+      .metric-sub { fill:#747977; font-size:9.5px; font-weight:600; letter-spacing:1.1px; }
       .boot { animation: boot 16s ease-out infinite; }
       .portrait { animation: portrait 16s ease-out infinite; }
       .reveal-1 { animation: reveal1 16s ease-out infinite; }
@@ -102,40 +103,43 @@
   <text x="44" y="535" class="micro">SOURCE // SUPPLIED CAT ART · VECTOR PIXEL MAP</text>
 
   <g class="reveal-1">
-    <text x="505" y="98" class="label">AI ENGINEERING // AGENTIC SYSTEMS</text>
+    <text x="505" y="98" class="label">AI ENGINEERING // AGENTIC SYSTEMS &amp; ROBOTICS</text>
     <text x="505" y="144" class="name">PUTTALA JEEVAN KUMAR</text>
-    <text x="507" y="179" class="role">AI SYSTEMS ENGINEER</text>
-    <text x="507" y="221" class="copy">Building agentic AI systems across orchestration,</text>
-    <text x="507" y="247" class="copy">evaluation, computer vision, and robotics.</text>
+    <text x="507" y="179" class="role">AI SYSTEMS &amp; ROBOTICS ENGINEER</text>
+    <text x="507" y="221" class="copy">Building agentic AI systems, physical robotics,</text>
+    <text x="507" y="247" class="copy">computer vision, CAD hardware, and verified OSS.</text>
   </g>
 
   <g class="reveal-2">
     <rect x="505" y="275" width="315" height="132" rx="5" fill="#151717" stroke="#3B3F3D"/>
     <text x="524" y="301" class="micro">PRIMARY FOCUS</text>
     <path d="M524 313H800" stroke="#272A29"/>
-    <circle cx="528" cy="329" r="3" fill="#ADB1AF"/><text x="542" y="334" class="value-sm">AGENTIC SYSTEMS</text>
-    <circle cx="528" cy="351" r="3" fill="#ADB1AF"/><text x="542" y="356" class="value-sm">AI ORCHESTRATION</text>
-    <circle cx="528" cy="373" r="3" fill="#ADB1AF"/><text x="542" y="378" class="value-sm">MACHINE LEARNING</text>
-    <circle cx="528" cy="395" r="3" fill="#ADB1AF"/><text x="542" y="400" class="value-sm">COMPUTER VISION</text>
+    <circle cx="528" cy="329" r="3" fill="#ADB1AF"/><text x="542" y="334" class="value-sm">AGENTIC AI &amp; VERIFICATION</text>
+    <circle cx="528" cy="351" r="3" fill="#ADB1AF"/><text x="542" y="356" class="value-sm">COMPUTER VISION &amp; ML</text>
+    <circle cx="528" cy="373" r="3" fill="#ADB1AF"/><text x="542" y="378" class="value-sm">MULTI-AGENT RUNTIMES</text>
+    <circle cx="528" cy="395" r="3" fill="#ADB1AF"/><text x="542" y="400" class="value-sm">3D &amp; FULL-STACK SYSTEMS</text>
 
     <rect x="838" y="275" width="337" height="132" rx="5" fill="#151717" stroke="#3B3F3D"/>
-    <text x="857" y="301" class="micro">ROBOTICS SIGNAL</text>
+    <text x="857" y="301" class="micro">ROBOTICS &amp; HARDWARE</text>
     <path d="M857 313H1155" stroke="#272A29"/>
-    <text x="857" y="340" class="value">ROS 2</text><text x="986" y="340" class="value">AUTONOMOUS SYSTEMS</text>
-    <text x="857" y="371" class="value">SIMULATION</text><text x="986" y="371" class="value">PERCEPTION</text>
+    <text x="857" y="340" class="value">ROS 2 / MUJOCO</text><text x="1024" y="340" class="value">SIM-TO-REAL</text>
+    <text x="857" y="371" class="value">CAD / KICAD</text><text x="1024" y="371" class="value">MANIPULATION</text>
   </g>
 
   <g class="reveal-3">
-    <rect x="505" y="425" width="225" height="104" rx="5" fill="#151717" stroke="#3B3F3D"/>
-    <text x="524" y="450" class="micro">MERGE SIGNAL</text>
-    <text x="524" y="493" class="metric">70+</text>
-    <text x="606" y="492" class="metric-label">MERGED PRs</text>
+    <rect x="505" y="425" width="256" height="104" rx="5" fill="#151717" stroke="#3B3F3D"/>
+    <text x="524" y="448" class="micro">MERGE SIGNAL · PULL SHARK x3</text>
+    <text x="524" y="492" class="metric">130+</text>
+    <text x="617" y="479" class="metric-label">TOTAL MERGED</text>
+    <text x="617" y="496" class="metric-label">PRs (PUB+PRIV)</text>
+    <text x="524" y="517" class="metric-sub">63 PUBLIC · 67 INTERNAL</text>
 
-    <rect x="744" y="425" width="300" height="104" rx="5" fill="#151717" stroke="#3B3F3D"/>
-    <text x="763" y="450" class="micro">OPEN SOURCE</text>
-    <text x="763" y="493" class="metric">50+</text>
-    <text x="845" y="480" class="metric-label">EXTERNAL OSS</text>
-    <text x="845" y="498" class="metric-label">PRs MERGED</text>
+    <rect x="775" y="425" width="269" height="104" rx="5" fill="#151717" stroke="#3B3F3D"/>
+    <text x="794" y="448" class="micro">PUBLIC OPEN SOURCE</text>
+    <text x="794" y="492" class="metric">60+</text>
+    <text x="866" y="479" class="metric-label">EXTERNAL PUBLIC</text>
+    <text x="866" y="496" class="metric-label">OSS PRs MERGED</text>
+    <text x="794" y="517" class="metric-sub">59 KORNIA · 1 TRANSFORMERS</text>
   </g>
 
   <g class="reveal-4">
@@ -146,7 +150,7 @@
   </g>
 
   <rect x="505" y="550" width="670" height="38" rx="4" fill="#151717" stroke="#3B3F3D"/>
-  <text x="524" y="575" class="label">RELIABLE SYSTEMS // AGENTS · VISION · ROBOTICS</text>
+  <text x="524" y="575" class="label">RELIABLE SYSTEMS // AGENTS · VISION · ROBOTICS · CAD</text>
   <rect x="1148" y="566" width="9" height="2" fill="#F3F1EC" class="cursor"/>
-  <text x="1171" y="603" class="micro" text-anchor="end">TJK // 01</text>
+  <text x="1171" y="603" class="micro" text-anchor="end">PJK // G1</text>
 </svg>
