@@ -42,23 +42,21 @@
 | --- | --- | --- |
 | **[AgentForge QA](https://github.com/Jeevang1-epic/agentforge-qa)**<br>[`npm v0.3.0`](https://www.npmjs.com/package/agentforge-qa) · [Site](https://agentforge-qa.vercel.app/) | AI Verification | Local-first deterministic CLI checking coding-agent claims against commands, artifacts, Git state, diffs, and a zero-LLM Failure Suppression Scanner. |
 | **[Dual-Arm Chess Robot](https://github.com/Jeevang1-epic/chess-robot-dobot)**<br>[Build Log](https://jeevang1-epic.github.io/G1-chess-robot-build-log/) | Physical Robotics | Camera-only dual-Dobot chess robot played live at ROSCon India 2026: AprilTag `SOLVEPNP_IPPE` calibration, ResNet-18 on 71,296 crops (99.98% square acc.), Stockfish Skill 20, and 2-leg handoffs. |
-| **[Satark](https://github.com/Jeevang1-epic/Satark)**<br>[Live App](https://satark-web.vercel.app) | AI Security | Multimodal fraud evidence workspace cross-checking calls, messages, payment slips, and screenshots into verifiable audit dossiers. |
-| **[COOLForge](https://github.com/Jeevang1-epic/COOLForge)** | Vision Systems | Quality-constrained OpenCV pipeline autotuner with automatic regression rollbacks, auditable agent traces, and reproducible benchmarks. |
-| **[AgentForge TestPilot](https://github.com/Jeevang1-epic/AgentForge-TestPilot)**<br>[Live Demo](https://agentforge-testpilot.vercel.app) | Agent Governance | Deterministic release governance, risk scoring, test evidence inspection, and sign-off proof artifacts for enterprise automations. |
 | **[JdeRobot / ROS 2 F1](https://github.com/Jeevang1-epic/JdeRobot-GSoC26-ROS2-F1-G1)** | Autonomous Racing | End-to-end monocular behavioral cloning and ROS 2 visual-servoing control pipeline for autonomous racing. |
+| **[AgentForge TestPilot](https://github.com/Jeevang1-epic/AgentForge-TestPilot)**<br>[Live Demo](https://agentforge-testpilot.vercel.app) | Agent Governance | Deterministic release governance, risk scoring, test evidence inspection, and sign-off proof artifacts for enterprise automations. |
 | **[Desert-Net](https://github.com/Jeevang1-epic/Desert-Net-Offroad-Segmentation)** & **[Fire Benchmark](https://github.com/Jeevang1-epic/Real-time-fire-detection-YOLO-ViT-CNN-vs-RTDETR_G1)** | Computer Vision | DINOv2 10-class off-road rover segmentation (`+28.8%` mIoU) and a controlled 200-epoch YOLOv8s vs. RT-DETR-L fire/smoke study (`33%` fewer false positives). |
 | **[DeepLense / ML4Sci](https://github.com/Jeevang1-epic/ML4Sci-DeepLense-GSoC-Jeevan)** | Scientific ML | Reproducible PyTorch strong gravitational-lensing classification, localization, and evaluation pipelines. |
 
 ### Private & active builds *(upcoming public releases)*
 
-| Project | Status / Live | What is being built |
+| Project | Status | What is being built |
 | --- | --- | --- |
-| **PongPilot** | Private · [Live Sim](https://g1-builder-universe-v2.vercel.app/#pongpilot) | MuJoCo sim-to-real robotic table-tennis balancing and juggling on 6-DOF LeRobot SO-101 and dual-arm OpenArm (`100%` 30s hold across 200 trials, `4.5 mm` / `5.3 mm` PPO RMS error, OpenSCAD mount & real hardware loop). |
-| **G1 CoreChess** | Private · [Web Board](https://g1-corechess.vercel.app) | Camera-free self-moving CoreXY magnetic chessboard: 64-square Hall sensor matrix, KiCad 8 modular PCBs, 3D-printed CAD mounts, Klipper G-code, half-square A* pathfinding, and Hungarian auto-reset. |
-| **Gitomon** | Private · [Live Platform](https://gitomon-world.vercel.app) | Full-stack developer platform turning GitHub repositories into deterministic 2.5D software creatures with Repository DNA, versioned genomes, evolution memory, and battles. |
 | **G11 Personal AI Operator** | Private *(v7.3)* | Local-first real-time voice and desktop AI runtime (`768 ms` warm spoken reply, `$0` local inference, SQLite parallel-wave DAG worktrees, A2A v1.0.1 + MCP, `52/52` `Pass^3` local evals). |
+| **PongPilot** | Private · [Live Sim](https://g1-builder-universe-v2.vercel.app/#pongpilot) | MuJoCo sim-to-real robotic table-tennis balancing and juggling on 6-DOF LeRobot SO-101 and dual-arm OpenArm (`100%` 30s hold across 200 trials, `4.5 mm` / `5.3 mm` PPO RMS error, OpenSCAD mount & real hardware loop). |
+| **Gitomon** | Private · [Live Platform](https://gitomon-world.vercel.app) | Full-stack developer platform turning GitHub repositories into deterministic 2.5D software creatures with Repository DNA, versioned genomes, evolution memory, and battles. |
 | **AgentForge QA Desktop** | Private *(in testing)* | Local Electron/React multi-agent coding workbench gating multiple coding agents behind independent deterministic verification before merging to `main`. |
-| **AYYO Humanoid** | Private · [Project Site](https://ayyo-humanoid.vercel.app/) | Simulation-first humanoid robotics foundation in ROS 2, Gazebo Harmonic, and MoveIt (contact-gated simulated grasping; hardware validation explicitly unclaimed). |
+| **AYYO Humanoid** | Private *(sim-first)* | Simulation-first humanoid robotics foundation in ROS 2, Gazebo Harmonic, and MoveIt (contact-gated simulated grasping; hardware validation explicitly unclaimed). |
+| **G1 CoreChess** | Private *(hardware R&D)* | Camera-free self-moving smart chessboard under active hardware, firmware, and motion-planning development. |
 | **Many Eyes** & **Kessler** | Private *(active 3D)* | Browser-native 3D physics builds: a 5-species WebGL2 archipelago game (Three.js + Rapier) and a 60 FPS WebGPU/Web Worker orbital collision simulator. |
 | **More private work & R&D** | Private *(ongoing)* | Additional internal projects, robotics experiments, and private contributions. Selected systems will move to public repositories and be linked here as they release. |
 
@@ -69,6 +67,8 @@
 
 | Repository | Focus |
 | --- | --- |
+| **[Satark](https://github.com/Jeevang1-epic/Satark)** ([Live](https://satark-web.vercel.app)) | Multimodal fraud evidence workspace cross-checking calls, messages, payment slips, and screenshots into verifiable audit dossiers. |
+| **[COOLForge](https://github.com/Jeevang1-epic/COOLForge)** | Quality-constrained OpenCV pipeline autotuner with automatic regression rollbacks, auditable agent traces, and reproducible local benchmarks. |
 | **[ForgePilot Autopilot Runtime](https://github.com/Jeevang1-epic/forgepilot-autopilot-runtime)** | Local-first Qwen workflow runtime with human approval gates and an inspectable Flight Recorder proof trail. |
 | **[Reliability-Triage-Bench](https://github.com/Jeevang1-epic/Reliability-Triage-Bench)** & **[Sentinel-SRE](https://github.com/Jeevang1-epic/G1_sentinel-sre)** | OpenEnv Dockerized incident-response and SRE outage simulators for evaluating agent triage and recovery. |
 | **[RailScan Pro](https://github.com/Jeevang1-epic/railscan-pro-edge-ai-rover)** | Edge-AI railway inspection rover pipeline with ONNX inference, temporal danger smoothing, and latched Arduino E-stop. |
@@ -108,7 +108,7 @@
 
 | AI & Agent Systems | Vision & ML | Robotics & Simulation | CAD, Hardware & 3D |
 | --- | --- | --- | --- |
-| Multi-agent orchestration<br>Deterministic verification<br>Agent evals & OpenEnv<br>MCP & A2A v1.0.1<br>Real-time voice & memory<br>Local-first AI (Ollama) | PyTorch & CUDA (AMP)<br>Kornia & OpenCV<br>YOLOv8 / RT-DETR<br>ResNet / DINOv2 / ViT<br>Semantic segmentation<br>RL (PPO) & behavioral cloning | ROS 2 (Humble / Jazzy)<br>MuJoCo & Gazebo Harmonic<br>MoveIt & inverse kinematics<br>Sim-to-real (PID / PPO / Kalman)<br>AprilTags & camera calibration<br>Dobot / SO-101 / OpenArm | Parametric CAD (OpenSCAD / STL)<br>KiCad 8 PCB layout<br>Klipper / CoreXY motion<br>Raspberry Pi & Hall matrices<br>Three.js (WebGL2 / WebGPU)<br>Rapier 3D physics |
+| Multi-agent orchestration<br>Deterministic verification<br>Agent evals & OpenEnv<br>MCP & A2A v1.0.1<br>Real-time voice & memory<br>Local-first AI (Ollama) | PyTorch & CUDA (AMP)<br>Kornia & OpenCV<br>YOLOv8 / RT-DETR<br>ResNet / DINOv2 / ViT<br>Semantic segmentation<br>RL (PPO) & behavioral cloning | ROS 2 (Humble / Jazzy)<br>MuJoCo & Gazebo Harmonic<br>MoveIt & inverse kinematics<br>Sim-to-real (PID / PPO / Kalman)<br>AprilTags & camera calibration<br>Dobot / SO-101 / OpenArm | Parametric CAD (OpenSCAD / STL)<br>KiCad PCB layout<br>Embedded motion control<br>Raspberry Pi & sensor arrays<br>Three.js (WebGL2 / WebGPU)<br>Rapier 3D physics |
 
 **Languages:** Python *(primary)* · TypeScript / JavaScript *(strong)* · C++ *(working)* · Rust *(exploratory)* · SQL · Bash / PowerShell<br>
 **Systems & Tooling:** Git / GitHub Actions · Docker · Next.js / React / FastAPI / Node.js · PostgreSQL / SQLite · Electron · Vercel · Linux / WSL · local-first developer tooling
