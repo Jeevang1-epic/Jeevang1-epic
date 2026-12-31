@@ -61,21 +61,21 @@
 | **More private work & R&D** | Private *(ongoing)* | Additional internal projects, robotics experiments, and private contributions. Selected systems will move to public repositories and be linked here as they release. |
 
 <details>
-<summary><strong>More public repositories & benchmarks (click to expand)</strong></summary>
+<summary><strong>More projects &amp; benchmarks (click to expand)</strong></summary>
 
 <br>
 
-| Repository | Focus |
+| Project | Focus |
 | --- | --- |
-| **[Satark](https://github.com/Jeevang1-epic/Satark)** ([Live](https://satark-web.vercel.app)) | Multimodal fraud evidence workspace cross-checking calls, messages, payment slips, and screenshots into verifiable audit dossiers. |
-| **[COOLForge](https://github.com/Jeevang1-epic/COOLForge)** | Quality-constrained OpenCV pipeline autotuner with automatic regression rollbacks, auditable agent traces, and reproducible local benchmarks. |
-| **[ForgePilot Autopilot Runtime](https://github.com/Jeevang1-epic/forgepilot-autopilot-runtime)** | Local-first Qwen workflow runtime with human approval gates and an inspectable Flight Recorder proof trail. |
-| **[Reliability-Triage-Bench](https://github.com/Jeevang1-epic/Reliability-Triage-Bench)** & **[Sentinel-SRE](https://github.com/Jeevang1-epic/G1_sentinel-sre)** | OpenEnv Dockerized incident-response and SRE outage simulators for evaluating agent triage and recovery. |
-| **[RailScan Pro](https://github.com/Jeevang1-epic/railscan-pro-edge-ai-rover)** | Edge-AI railway inspection rover pipeline with ONNX inference, temporal danger smoothing, and latched Arduino E-stop. |
-| **[Aquila Mechanica](https://github.com/Jeevang1-epic/Aquila-Mechanica)** | Interactive 1:1 Three.js mechanical Golden Eagle modeling avian linkages, iris optics, and articulated flight geometry. |
-| **[LocalOps AI](https://github.com/Jeevang1-epic/localops-ai)** | Agentic small-business operations command center running sequential agents over a live Business Twin. |
-| **[AegisOmni](https://github.com/Jeevang1-epic/aegis-omni)** | Fire TV Vega OS care control plane bridged to Alexa+ via Streamable HTTP MCP. |
-| **[NOVA-1 Launch](https://github.com/Jeevang1-epic/NOVA-1-Launch)** | Deterministic scroll-driven canvas cinema experience for an autonomous electric explorer. |
+| **Satark** | Multimodal fraud evidence workspace cross-checking calls, messages, payment slips, and screenshots into verifiable audit dossiers. |
+| **COOLForge** | Quality-constrained OpenCV pipeline autotuner with automatic regression rollbacks, auditable agent traces, and reproducible local benchmarks. |
+| **ForgePilot Autopilot Runtime** | Local-first Qwen workflow runtime with human approval gates and an inspectable Flight Recorder proof trail. |
+| **Reliability-Triage-Bench & Sentinel-SRE** | OpenEnv Dockerized incident-response and SRE outage simulators for evaluating agent triage and recovery. |
+| **RailScan Pro** | Edge-AI railway inspection rover pipeline with ONNX inference, temporal danger smoothing, and latched Arduino E-stop. |
+| **Aquila Mechanica** | Interactive 1:1 Three.js mechanical Golden Eagle modeling avian linkages, iris optics, and articulated flight geometry. |
+| **LocalOps AI** | Agentic small-business operations command center running sequential agents over a live Business Twin. |
+| **AegisOmni** | Fire TV Vega OS care control plane bridged to Alexa+ via Streamable HTTP MCP. |
+| **NOVA-1 Launch** | Deterministic scroll-driven canvas cinema experience for an autonomous electric explorer. |
 
 </details>
 
