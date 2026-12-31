@@ -7,7 +7,7 @@
 <p align="center">
   Building agentic AI systems, physical robotics, computer vision, CAD hardware, and verified open-source fixes.
   <br>
-  <a href="https://g1-builder-universe-v2.vercel.app/">Portfolio (G1 Builder's Universe)</a>
+  <a href="https://g1-builder-universe-v2.vercel.app/">Portfolio</a>
   &nbsp;·&nbsp;
   <a href="https://jeevang1-epic.github.io/G1-chess-robot-build-log/">Chess Robot Build Log</a>
   &nbsp;·&nbsp;
@@ -53,13 +53,14 @@
 
 | Project | Status / Live | What is being built |
 | --- | --- | --- |
-| **PongPilot** | Private · [Interactive Sim](https://g1-builder-universe-v2.vercel.app/#pongpilot) | MuJoCo sim-to-real robotic table-tennis balancing and juggling on 6-DOF LeRobot SO-101 and dual-arm OpenArm (`100%` 30s hold across 200 trials, `4.5 mm` / `5.3 mm` PPO RMS error, OpenSCAD mount & real hardware loop). |
+| **PongPilot** | Private · [Live Sim](https://g1-builder-universe-v2.vercel.app/#pongpilot) | MuJoCo sim-to-real robotic table-tennis balancing and juggling on 6-DOF LeRobot SO-101 and dual-arm OpenArm (`100%` 30s hold across 200 trials, `4.5 mm` / `5.3 mm` PPO RMS error, OpenSCAD mount & real hardware loop). |
 | **G1 CoreChess** | Private · [Web Board](https://g1-corechess.vercel.app) | Camera-free self-moving CoreXY magnetic chessboard: 64-square Hall sensor matrix, KiCad 8 modular PCBs, 3D-printed CAD mounts, Klipper G-code, half-square A* pathfinding, and Hungarian auto-reset. |
 | **Gitomon** | Private · [Live Platform](https://gitomon-world.vercel.app) | Full-stack developer platform turning GitHub repositories into deterministic 2.5D software creatures with Repository DNA, versioned genomes, evolution memory, and battles. |
 | **G11 Personal AI Operator** | Private *(v7.3)* | Local-first real-time voice and desktop AI runtime (`768 ms` warm spoken reply, `$0` local inference, SQLite parallel-wave DAG worktrees, A2A v1.0.1 + MCP, `52/52` `Pass^3` local evals). |
 | **AgentForge QA Desktop** | Private *(in testing)* | Local Electron/React multi-agent coding workbench gating multiple coding agents behind independent deterministic verification before merging to `main`. |
 | **AYYO Humanoid** | Private · [Project Site](https://ayyo-humanoid.vercel.app/) | Simulation-first humanoid robotics foundation in ROS 2, Gazebo Harmonic, and MoveIt (contact-gated simulated grasping; hardware validation explicitly unclaimed). |
 | **Many Eyes** & **Kessler** | Private *(active 3D)* | Browser-native 3D physics builds: a 5-species WebGL2 archipelago game (Three.js + Rapier) and a 60 FPS WebGPU/Web Worker orbital collision simulator. |
+| **More private work & R&D** | Private *(ongoing)* | Additional internal projects, robotics experiments, and private contributions. Selected systems will move to public repositories and be linked here as they release. |
 
 <details>
 <summary><strong>More public repositories & benchmarks (click to expand)</strong></summary>
@@ -80,7 +81,7 @@
 
 ## Open source
 
-**60 external public OSS PRs merged** — part of **130+ total merged PRs** across public and private engineering repositories (**Pull Shark x3**).
+**60 external public OSS PRs merged** (part of **130+ total merged PRs** across public and private engineering repositories, **Pull Shark x3**).
 
 - **[Kornia (`kornia/kornia`)](https://github.com/kornia/kornia/pulls?q=is%3Apr+is%3Amerged+author%3AJeevang1-epic):** **59 merged PRs** spanning differentiable geometry, numerical stability, half-precision gradient fixes, augmentation parity, metrics/losses, and API documentation.
 - **[Hugging Face Transformers (`#45642`)](https://github.com/huggingface/transformers/pull/45642):** Fixed local-model `trust_remote_code` module cache collisions via source-content fingerprinting.
